@@ -3,6 +3,8 @@
 </div>
 
 <p align="center">
+  <a href="https://portfolio.redel.site"><strong>Explore my portfolio ↗</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/redel-byte/Introduction_to_deeplearning">Explore NeuroVision AI</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/redel-byte/EduPredict">See a prediction app</a>
@@ -38,6 +40,6 @@ I'm currently exploring **computer vision, LLM applications, RAG, and reliable m
 
 ### Let's connect
 
-[Email](mailto:ridouanelhabib1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/el-habib-ridouane-ab64922a2/) · [GitHub projects](https://github.com/redel-byte?tab=repositories)
+[Portfolio](https://portfolio.redel.site) · [Email](mailto:ridouanelhabib1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/el-habib-ridouane-ab64922a2/) · [GitHub projects](https://github.com/redel-byte?tab=repositories)
 
 <sub>Built to stay readable in light and dark GitHub themes. The header animation pauses when reduced motion is preferred.</sub>
